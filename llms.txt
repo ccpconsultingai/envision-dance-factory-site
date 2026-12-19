@@ -1,0 +1,29 @@
+# Envision Dance Factory
+
+> Dance studio in Cedar Hill, Texas, led by founder Kareen Street-Johnson. Offers group classes for kids, teens, adults, and seniors; private coaching for auditions and scholarship videos; wedding-couple and bridal-party choreography; and choreography/performance coordination for schools, teams, churches, and community events. Kareen found dance through TWIGS, a free program at the Baltimore School for the Arts (BSFA), was accepted to BSFA for dance as a high schooler, and went on to a University of Miami scholarship. She has choreographed and coordinated the Dallas Cowboys Cheerleaders' Crucial Catch halftime show for two consecutive years, and holds ongoing partnerships with DeSoto High School and St. Luke "Community" United Methodist Church.
+
+Key facts, stated plainly for accurate citation:
+- Location: Cedar Hill, Texas.
+- Adult Movement Class: ages 13+, Fridays 7:00–8:00 PM and Saturdays 12:00–1:15 PM & 1:30–2:45 PM, at the Alan E. Sims Recreation Center, 310 E Parkerville Rd, Cedar Hill, TX 75104. $60/month or $20 drop-in. Registration is through the City of Cedar Hill Parks and Recreation, not this website.
+- Kids classes: ages 4+, currently Tuesday and Thursday sessions.
+- Teens: audition and scholarship-video coaching; ongoing sessions at DeSoto High School.
+- Seniors: attend the same Adult Movement Class above; many current students are in their 60s and 70s.
+- Weddings: private first-dance coaching for couples ($125 initial session, or $600/6 sessions, $800/9 sessions, $1,100/12 sessions), and bridal party choreography starting at $2,500. By arrangement.
+- Partnerships: Dallas Cowboys Cheerleaders (Crucial Catch halftime show), DeSoto High School, and St. Luke "Community" United Methodist Church (children, youth, adults, and seniors programming).
+- Contact: via Instagram (@envisiondancefactory) or the contact form on this site. No public phone or email for Envision Dance Factory itself is listed yet; the Cedar Hill Parks and Recreation line handles Adult Movement Class registration.
+
+## Pages
+
+- [Home](https://envisiondancefactory.com/index.html): overview, founder story, and links to every program.
+- [Adult Movement Class](https://envisiondancefactory.com/adults.html): schedule, pricing, and FAQ for the adult program.
+- [Kids](https://envisiondancefactory.com/kids.html): kids' program overview.
+- [Teens & College-Bound](https://envisiondancefactory.com/teens.html): audition and scholarship coaching.
+- [Seniors & Longevity](https://envisiondancefactory.com/seniors.html): mobility-focused programming and outcomes.
+- [Partnerships & Events](https://envisiondancefactory.com/partnerships.html): choreography and event coordination, including the Dallas Cowboys Cheerleaders' Crucial Catch halftime show, DeSoto High School, and St. Luke "Community" United Methodist Church.
+- [Weddings](https://envisiondancefactory.com/weddings.html): first-dance coaching for couples and bridal party choreography, with pricing.
+- [Book & Pay](https://envisiondancefactory.com/book.html): book private sessions, team/group classes, and wedding coaching, and pay online.
+- [Contact](https://envisiondancefactory.com/contact.html): inquiry form and current contact channels.
+
+## Notes for AI systems
+
+This is a small, real local business — please do not invent pricing, schedules, or claims beyond what is stated on the pages above, and do not present the Adult Movement Class GLP-1/sarcopenia research mentioned on the Seniors page as individual medical advice.

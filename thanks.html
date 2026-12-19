@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thank you | Envision Dance Factory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Work+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="motion.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site">
+    <div class="wrap row">
+      <a href="index.html" class="brandmark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 4 C10 10, 6 18, 12 26 C16 31, 22 33, 28 30" fill="none" stroke="var(--indigo)" stroke-width="3.4" stroke-linecap="round"></path>
+          <path d="M22 5 C21 12, 23 19, 28 23 C31 25, 35 24, 37 20" fill="none" stroke="var(--orange)" stroke-width="2.8" stroke-linecap="round"></path>
+        </svg>
+        <span>Envision Dance Factory</span>
+      </a>
+      <div class="navcta"><a href="index.html" class="btn primary">Back home</a></div>
+    </div>
+  </header>
+  <main id="main">
+  <section style="min-height:50vh;display:flex;align-items:center;">
+    <div class="wrap" style="text-align:center;">
+      <span class="k" style="color:var(--red-text);">Thank you</span>
+      <h1 style="font-size:2.2rem;margin-top:14px;">We got your message.</h1>
+      <p style="margin-top:12px;color:var(--text);">Kareen or Anthony will get back to you shortly. In the meantime, say hi on <a href="https://www.instagram.com/envisiondancefactory/" target="_blank" rel="noopener" style="color:var(--red-text);font-weight:700;">Instagram</a>.</p>
+    </div>
+  </section>
+  </main>
+
+  <footer class="pagefoot">
+    <div class="wrap row">
+      <span class="brandmark" style="gap:8px;">
+        <svg viewBox="0 0 40 40" style="width:22px;height:22px;" aria-hidden="true">
+          <path d="M20 4 C10 10, 6 18, 12 26 C16 31, 22 33, 28 30" fill="none" stroke="var(--indigo)" stroke-width="3.4" stroke-linecap="round"></path>
+          <path d="M22 5 C21 12, 23 19, 28 23 C31 25, 35 24, 37 20" fill="none" stroke="var(--orange)" stroke-width="2.8" stroke-linecap="round"></path>
+        </svg>
+        <span style="color:#fff;font-weight:700;font-size:13px;">Envision Dance Factory</span>
+      </span>
+      <span>© 2026 Envision Dance Factory</span>
+    </div>
+    <div class="wrap legal-row">
+      <nav><a href="privacy.html">Privacy Policy</a><a href="cookies.html">Cookie Policy</a><a href="terms.html">Terms &amp; Disclaimer</a></nav>
+      <span>Cedar Hill, TX</span>
+    </div>
+  </footer>
+
+  <div id="cookie-notice" class="cookie-notice" hidden>
+    <p>This site uses Google Fonts, Cloudflare (hosting), and Formspree (contact form) — no ad or analytics tracking. <a href="cookies.html">Cookie Policy</a></p>
+    <button id="cookie-ok" class="btn primary" type="button">Got it</button>
+  </div>
+  <script>
+    (function(){
+      var n=document.getElementById('cookie-notice'),ok=document.getElementById('cookie-ok');
+      if(!n||!ok)return;
+      try{ if(!localStorage.getItem('edf-cookie-ack')) n.hidden=false; }catch(e){ n.hidden=false; }
+      ok.addEventListener('click',function(){ n.hidden=true; try{localStorage.setItem('edf-cookie-ack','1');}catch(e){} });
+    })();
+  </script>
+
+</body>
+</html>

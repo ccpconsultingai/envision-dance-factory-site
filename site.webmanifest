@@ -1,0 +1,11 @@
+{
+  "name": "Envision Dance Factory",
+  "short_name": "Envision",
+  "icons": [
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#160f27",
+  "background_color": "#fdf8f0",
+  "display": "browser"
+}

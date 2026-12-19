@@ -1,0 +1,9 @@
+/*
+  Baseline security headers for Cloudflare Pages.
+  Keep external policy changes (analytics, embeds, booking widgets) explicit
+  if those services are added later.
+*/
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
