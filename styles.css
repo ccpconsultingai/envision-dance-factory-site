@@ -71,6 +71,8 @@ header.site .row{display:flex;align-items:center;justify-content:space-between;g
 .brandmark::before{content:"";width:36px;height:36px;flex:none;border-radius:8px;background:url("assets/lockup-wide.jpg") left center/auto 36px no-repeat;mix-blend-mode:multiply;}
 .brandmark span{font-weight:700;font-size:1.05rem;color:var(--ink);}
 nav.links{display:flex;gap:24px;font-size:14px;font-weight:600;color:var(--text);}
+nav.links .home-link{display:inline-flex;align-items:center;gap:4px;color:var(--ink);}
+nav.links .home-link span{font-size:18px;line-height:1;}
 nav.links a:hover, nav.links a.active{color:var(--red-text);}
 .navcta{display:flex;align-items:center;gap:14px;}
 .navmenu-btn{display:none;background:none;border:none;font-size:22px;cursor:pointer;color:var(--ink);}
@@ -228,6 +230,13 @@ nav.links a:hover, nav.links a.active{color:var(--red-text);}
 .pcard .meta b{color:var(--ink);}
 .pcard.featured{border:2px solid var(--red);}
 .pcard .more{margin-top:6px;font-weight:700;color:var(--red-text);font-size:13px;}
+.pcard{--rx:0deg;--ry:0deg;--lift:0px;position:relative;transform:perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));transform-style:preserve-3d;will-change:transform;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;}
+.pcard::after{content:"";position:absolute;inset:0;border-radius:16px;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--glow-x,50%) var(--glow-y,10%),rgba(255,255,255,.5),transparent 34%);transition:opacity .3s ease;}
+.pcard:hover{--lift:-7px;box-shadow:0 20px 42px rgba(22,15,39,.16);}
+.pcard:hover::after{opacity:.55;}
+.pcard .body{transform:translateZ(12px);}
+@media (hover:none){.pcard{transform:none!important;will-change:auto;}.pcard .body{transform:none;}.pcard::after{display:none;}}
+@media (prefers-reduced-motion: reduce){.pcard,.pcard:hover{--rx:0deg;--ry:0deg;--lift:0px;transform:none!important;}.pcard .body{transform:none;}.pcard::after{display:none;}}
 @media (prefers-reduced-motion: reduce){.pcard{transition:none;}}
 
 /* messaging framework block (hook / problem / challenge / why) */
